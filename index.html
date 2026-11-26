@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MENTO — bolsos hechos a mano, personalizados en Rosario, Santa Fe.">
+  <title>MENTO — Hecho para moverse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand-mark" href="#inicio" aria-label="MENTO inicio">
+      <img src="assets/logo.png" alt="Logo M! de MENTO">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#nosotros">Sobre nosotros</a>
+      <a href="#packaging">Packaging</a>
+      <a href="#calculadora">Calculadora</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="header-cta" href="#pedidos">HACÉ TU PEDIDO <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <img class="hero-photo" src="nombre.jpg"Campaña MENTO" onerror="this.style.display='none'">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">MENTO · ROSARIO, ARGENTINA</p>
+        <h1>HECHO PARA<br><em>MOVERSE.</em></h1>
+        <p class="hero-copy">Bolsos con identidad propia. Diseñados para acompañarte todos los días, hechos a mano y a tu manera.</p>
+        <a class="button button-light" href="#productos">EXPLORAR COLECCIÓN <span>↘</span></a>
+      </div>
+      <div class="hero-bottom"><span>01 / OBJETOS DE USO DIARIO</span><span>DISEÑO · OFICIO · PERSONALIDAD</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="nosotros">
+      <div class="intro-label"><span class="tiny-mark">M!</span><span>01 — NUESTRA IDEA</span></div>
+      <div class="intro-copy">
+        <p class="eyebrow">NO ES SOLO UN BOLSO.</p>
+        <h2>ES PARTE DE<br><span>TU MOVIMIENTO.</span></h2>
+        <p>En MENTO creemos en los objetos que tienen algo propio. Creamos bolsos funcionales, con personalidad y detalles que hacen la diferencia. Cada pieza se confecciona con dedicación y puede adaptarse a tu estilo.</p>
+        <a class="text-link" href="#pedidos">CONOCÉ LAS OPCIONES <span>↗</span></a>
+      </div>
+      <div class="intro-stamp">MADE<br>TO MOVE<br><b>®</b></div>
+    </section>
+
+    <section class="products section-wrap" id="productos">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 — CATÁLOGO DIGITAL</p><h2>ENCONTRÁ<br><span>TU MENTO.</span></h2></div>
+        <p class="heading-note">Cinco modelos para empezar.<br>Un montón de formas de hacerlo tuyo.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image"><img src="bolso 1.jpg" alt="Bolso MENTO modelo 01" onerror="this.remove()"><span class="product-number">01</span><span class="image-tag">BEST SELLER</span></div>
+          <div class="product-meta"><div><h3>MODELO UNO</h3><p>Urbano / liviano</p></div><button class="order-product" data-model="Modelo 1">PEDIR ↗</button></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image tone-two"><img src="bolso 2.jpg" alt="Bolso MENTO modelo 02" onerror="this.remove()"><span class="product-number">02</span></div>
+          <div class="product-meta"><div><h3>MODELO DOS</h3><p>Diario / versátil</p></div><button class="order-product" data-model="Modelo 2">PEDIR ↗</button></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image tone-three"><img src="bolso 3.jpg" alt="Bolso MENTO modelo 03" onerror="this.remove()"><span class="product-number">03</span></div>
+          <div class="product-meta"><div><h3>MODELO TRES</h3><p>Minimal / esencial</p></div><button class="order-product" data-model="Modelo 3">PEDIR ↗</button></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image tone-four"><img src="bolso 4.jpg" alt="Bolso MENTO modelo 04" onerror="this.remove()"><span class="product-number">04</span></div>
+          <div class="product-meta"><div><h3>MODELO CUATRO</h3><p>Personal / único</p></div><button class="order-product" data-model="Modelo 4">PEDIR ↗</button></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image tone-five"><img src="bolso 5.jpg" alt="Bolso MENTO modelo 05" onerror="this.remove()"><span class="product-number">05</span></div>
+          <div class="product-meta"><div><h3>MODELO CINCO</h3><p>Custom / edición propia</p></div><button class="order-product" data-model="Modelo 5">PEDIR ↗</button></div>
+        </article>
+      </div>
+      <p class="catalog-note">Las fotos de catálogo son reemplazables: colocá tus imágenes con los nombres indicados en la carpeta principal.</p>
+    </section>
+
+    <section class="custom-band">
+      <div class="custom-symbol">M!</div>
+      <div><p class="eyebrow light">TU IDEA, NUESTRA CONFECCIÓN</p><h2>NO HAY DOS<br>MENTO IGUALES.</h2><p>Elegí colores, detalles y terminaciones. Contanos qué tenés en mente.</p></div>
+      <a class="button button-outline" href="#pedidos">PERSONALIZÁ EL TUYO ↗</a>
+    </section>
+
+    <section class="packaging section-wrap" id="packaging">
+      <div class="section-heading">
+        <div><p class="eyebrow">03 — PACKAGING</p><h2>EL DETALLE<br><span>TAMBIÉN CUENTA.</span></h2></div>
+        <p class="heading-note">Una presentación simple,<br>con la identidad de MENTO.</p>
+      </div>
+      <div class="packaging-layout">
+        <div class="bag-stage" id="bagStage" aria-label="Bolsa MENTO 3D interactiva. Arrastrá para girarla.">
+          <div class="bag-shadow"></div>
+          <div class="rope rope-left"></div><div class="rope rope-right"></div>
+          <div class="bag-3d" id="bag3d">
+            <div class="bag-face bag-front"><div class="bag-top"></div><img src="assets/logo.png" alt="Logo M! estampado en la bolsa"></div>
+            <div class="bag-face bag-back"><div class="bag-top"></div><img src="assets/logo.png" alt=""></div>
+            <div class="bag-face bag-side"></div>
+            <div class="bag-face bag-side opposite"></div>
+          </div>
+          <span class="drag-hint">↔ ARRASTRÁ PARA GIRAR</span>
+        </div>
+        <div class="packaging-info"><p class="eyebrow">BOLSA DE CORDÓN · EDICIÓN MENTO</p><h3>UN PACKAGING<br>CON IDENTIDAD.</h3><p>Bolsa tipo mochila con cierre de cordones, cuerpo bordó vino y logo M! en gris ceniza. Girá el modelo para observarlo desde distintos ángulos.</p><div class="swatches"><span></span><span></span><span></span><b>#681626</b><b>#C8C5C3</b></div><p class="small-note">Modelo 3D ilustrativo creado en CSS. La forma y los cordones son una representación visual del packaging de referencia.</p></div>
+      </div>
+    </section>
+
+    <section class="calculator" id="calculadora">
+      <div class="calculator-inner">
+        <div class="calculator-intro"><p class="eyebrow light">04 — HERRAMIENTA PARA EL TALLER</p><h2>LOS NÚMEROS<br><em>EN ORDEN.</em></h2><p>Calculá cuánto te cuesta producir cada bolso, cuánto cobrar y qué ganancia te queda. Todos los importes se pueden editar.</p><div class="calculator-disclaimer">Los valores iniciales son referencias orientativas de materiales publicados online en Argentina. Confirmá el precio con tu proveedor antes de presupuestar.</div></div>
+        <div class="calculator-panel">
+          <div class="calc-top"><span>COSTEO DE PRODUCCIÓN</span><span>ARS $</span></div>
+          <div class="calc-fields">
+            <label>Tela principal por bolso <small>Precio por metro × metros usados</small><div class="input-pair"><span>$</span><input id="fabricPrice" type="number" min="0" value="7020"><span>×</span><input id="fabricMeters" type="number" min="0" step="0.01" value="0.65"></div></label>
+            <label>Friselina / forrería <small>Precio por metro × metros usados</small><div class="input-pair"><span>$</span><input id="liningPrice" type="number" min="0" value="1000"><span>×</span><input id="liningMeters" type="number" min="0" step="0.01" value="0.35"></div></label>
+            <label>Herrajes, cierres y cordones <small>Costo total por unidad</small><div class="input-pair single"><span>$</span><input id="hardware" type="number" min="0" value="2500"></div></label>
+            <label>Hilo, etiquetas y extras <small>Costo total por unidad</small><div class="input-pair single"><span>$</span><input id="extras" type="number" min="0" value="1200"></div></label>
+            <label>Packaging <small>Bolsa, tarjeta y presentación</small><div class="input-pair single"><span>$</span><input id="packCost" type="number" min="0" value="900"></div></label>
+            <label>Mano de obra <small>Tu tiempo de confección</small><div class="input-pair single"><span>$</span><input id="labor" type="number" min="0" value="5000"></div></label>
+            <label>Otros gastos por unidad <small>Luz, desgaste, traslados, etc.</small><div class="input-pair single"><span>$</span><input id="otherCost" type="number" min="0" value="800"></div></label>
+            <label>Margen de ganancia deseado <small>Porcentaje sobre el costo</small><div class="input-pair single percent"><input id="margin" type="number" min="0" max="1000" value="40"><span>%</span></div></label>
+          </div>
+          <div class="calc-results">
+            <div><span>COSTO TOTAL</span><strong id="totalCost">$ 0</strong></div>
+            <div><span>PRECIO SUGERIDO</span><strong id="salePrice">$ 0</strong></div>
+            <div class="profit-result"><span>GANANCIA POR BOLSO</span><strong id="profit">$ 0</strong></div>
+          </div>
+          <div class="calc-footer"><label for="quantity">Cantidad a producir</label><input id="quantity" type="number" min="1" value="1"><div class="batch-result">Ganancia total estimada: <b id="batchProfit">$ 0</b></div></div>
+          <button class="reset-calc" id="resetCalc">RESTABLECER VALORES ↺</button>
+        </div>
+      </div>
+      <div class="price-sources">Referencias consultadas: <a href="https://www.trapitos.com.ar/telas-para-ropa/telas-para-bolsos-y-mochilas/telas-cordura-para-bolsos/" target="_blank" rel="noopener">Cordura desde $7.020/m</a> · <a href="https://trapitos.com.ar/tipos-de-telas-por-metro/tela-friselina/" target="_blank" rel="noopener">Friselina desde $1.000/m</a>. Valores visibles en las tiendas al momento de armar esta web; pueden cambiar.</div>
+    </section>
+
+    <section class="order-section section-wrap" id="pedidos">
+      <div class="section-heading">
+        <div><p class="eyebrow">05 — FORMULARIO DE PEDIDOS</p><h2>ARMÁ TU<br><span>PRÓXIMO MENTO.</span></h2></div>
+        <p class="heading-note">Contanos qué modelo querés<br>y cómo te gustaría personalizarlo.</p>
+      </div>
+      <form class="order-form" id="orderForm">
+        <div class="form-row"><label>Nombre y apellido<input name="nombre" required placeholder="Tu nombre"></label><label>WhatsApp<input name="whatsapp" required placeholder="Tu número de contacto"></label></div>
+        <div class="form-row"><label>Modelo<select name="modelo" id="modelSelect" required><option value="">Elegí un modelo</option><option>Modelo 1</option><option>Modelo 2</option><option>Modelo 3</option><option>Modelo 4</option><option>Modelo 5</option><option>Diseño personalizado</option></select></label><label>Color preferido<input name="color" placeholder="Ej. negro, bordó, gris..."></label></div>
+        <label>Detalles / personalización<textarea name="detalles" rows="4" placeholder="Contanos medidas, estampas, detalles o cualquier idea que tengas..."></textarea></label>
+        <button class="button button-dark" type="submit">ENVIAR PEDIDO POR EMAIL ↗</button>
+        <p class="form-hint">Se abrirá tu aplicación de correo con el pedido listo para enviar.</p>
+      </form>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="contact-top"><p class="eyebrow light">06 — HABLEMOS</p><h2>¿LO HACEMOS<br><em>REALIDAD?</em></h2><p>Consultas, pedidos personalizados y colaboraciones.</p><a class="button button-light" href="https://wa.me/543412114555" target="_blank" rel="noopener">ESCRIBINOS POR WHATSAPP ↗</a></div>
+      <div class="contact-bottom">
+        <div class="contact-brand"><img src="assets/nombre.png" alt="MENTO"><p>HECHO PARA MOVERSE.</p></div>
+        <div class="contact-details"><div><span>EMAIL</span><a href="mailto:mento_rosario@gmail.com">mento_rosario@gmail.com</a></div><div><span>WHATSAPP</span><a href="https://wa.me/543412114555" target="_blank" rel="noopener">341 211 4555</a></div><div><span>UBICACIÓN</span><p>Rosario, Santa Fe, Argentina</p></div></div>
+        <div class="social-links"><span>SEGUINOS</span><a href="https://www.instagram.com/mento_rosario/" target="_blank" rel="noopener">INSTAGRAM ↗</a><a href="mailto:mento_rosario@gmail.com">EMAIL ↗</a></div>
+      </div>
+      <footer><span>© 2026 MENTO — TODOS LOS DERECHOS RESERVADOS.</span><a href="#inicio">VOLVER ARRIBA ↑</a><span>ROSARIO, ARGENTINA</span></footer>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
